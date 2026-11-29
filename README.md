@@ -51,3 +51,7 @@ a pull request that adds one entry.
 
 Open an issue naming the entry. An entry that misleads, harms people or no longer resolves is
 removed.
+
+## Support
+
+Localix is made by a small lab without investors. If what we make saves you time, you can [buy us a coffee](https://buymeacoffee.com/localix).
