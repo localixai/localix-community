@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   mini-apps:
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event.pull_request.head.repo.fork && 'ubuntu-24.04' || fromJSON('["self-hosted", "Linux", "X64"]') }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/checkout@v5
@@ -31,7 +31,7 @@ jobs:
         run: .localix-marketplace/plugins/mini-app-authoring/bin/mini-app marketplace validate --fetch
 
   plugins:
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event.pull_request.head.repo.fork && 'ubuntu-24.04' || fromJSON('["self-hosted", "Linux", "X64"]') }}
     steps:
       - uses: actions/checkout@v5
       - name: Claude Code
