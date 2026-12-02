@@ -1,0 +1,43 @@
+# A report about an entry as a form: which entry, what is wrong with it and the evidence are asked
+# for up front, so a maintainer can act without a round of questions.
+name: Report an entry
+description: An entry misleads, harms people, or no longer resolves.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: A problem in an entry's own code belongs to its author's repository. Report here what the list itself gets wrong.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Which list
+      options:
+        - Mini apps
+        - Plugins
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name
+      description: The `name` of the entry, as the list spells it.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong
+      options:
+        - It misleads (it does not do what its description says)
+        - It harms people
+        - Its repository or marketplace no longer resolves
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you saw and how to see it again, with links. Remove anything private.
+    validations:
+      required: true
