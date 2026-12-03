@@ -7,6 +7,9 @@
 
 <h1 align="center">Localix Community</h1>
 
+> [!IMPORTANT]
+> **This list is archived.** It listed plugins and mini apps for [Localix Studio](https://github.com/localixai/localix-studio), which is archived too; that work goes on in [Localix Code](https://github.com/localixai/localix-code) ([code.localix.ai](https://code.localix.ai)). The repository stays here read-only and takes no new entries.
+
 <p align="center">
   <strong>Mini apps and plugins that people publish in their own repositories, listed for Localix and Claude Code</strong>
 </p>
@@ -27,10 +30,10 @@
 
 This repository holds no code. It is two lists:
 
-| File                                 | Lists     | Each entry names                                                              |
-| ------------------------------------ | --------- | ----------------------------------------------------------------------------- |
-| `.localix-mini-app/marketplace.json` | Mini apps | The author's own marketplace: a GitHub repository's release, or an address.   |
-| `.claude-plugin/marketplace.json`    | Plugins   | The repository the plugin lives in, as a Claude Code marketplace does.        |
+| File                                 | Lists     | Each entry names                                                            |
+| ------------------------------------ | --------- | --------------------------------------------------------------------------- |
+| `.localix-mini-app/marketplace.json` | Mini apps | The author's own marketplace: a GitHub repository's release, or an address. |
+| `.claude-plugin/marketplace.json`    | Plugins   | The repository the plugin lives in, as a Claude Code marketplace does.      |
 
 Both have the shape of a Claude Code `marketplace.json`: a `name`, an `owner`, `metadata`, and
 entries with a `name`, a `description` and a `source`. Each change to the mini app list is released,
